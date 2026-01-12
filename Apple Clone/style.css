@@ -1,0 +1,175 @@
+*{
+margin: 0;
+border: 0;
+}
+.nav-main{
+    /* make navbar stick to top as you scroll */
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgba(0,0,0,0.95);
+    font-size: 12px;
+    font-weight: 600;
+    /* subtle shadow to separate from content when stuck */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    transition: background-color 200ms ease, padding 200ms ease;
+}
+.nav{
+ color: white;
+}
+   
+
+.slide-1
+{
+   height: 530px;
+   width: 1400px;
+   background-color: #121933;
+    /* background-image: url(assets/ase-header-hero-202511_FMT_WHH.png); */
+   /* center the inner content */
+   display: flex;
+   justify-content: center; /* horizontal centering */
+   align-items: center;     /* vertical centering */
+}
+.hero-img{
+    width: 900px;
+    max-width: 100%; /* make it responsive on smaller screens */
+    height: auto;
+    display: block;
+}
+.hero-text{
+    color: white;
+  position: relative;
+    top: -90px;
+   /* left: 200px; */
+   text-align: center;
+}
+.slide-2{
+     /* make slide-2 a centered column layout */
+     width: 100%;
+     max-width: 1400px;
+     margin: 40px auto; /* center the slide container */
+     box-sizing: border-box;
+     min-height: 360px;
+     display: flex;
+     flex-direction: column; /* stack heading, text, buttons, image */
+     justify-content: center; /* vertical centering */
+     align-items: center;     /* horizontal centering */
+     gap: 12px;
+     padding: 24px;
+     background-color: black;
+     text-align: center;
+}
+
+.slide-2 img{
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.slide-2 button{
+    margin: 6px 6px;
+}
+
+@media (max-width: 600px){
+    .slide-2{padding: 18px; gap: 10px}
+    .slide-2 img{max-width: 60%;}
+}
+.pro{
+color: white;
+
+}
+
+ #buy:hover{
+    background-color: blue;
+ }
+
+
+#hyy{
+    display: inline;
+} 
+.slide-3{
+     /* make slide-2 a centered column layout */
+     width: 100%;
+     max-width: 1400px;
+     margin: 40px auto; /* center the slide container */
+     box-sizing: border-box;
+     min-height: 360px;
+     display: flex;
+     flex-direction: column; 
+     justify-content: center; /* vertical centering */
+     align-items: center;     /* horizontal centering */
+     gap: 12px;
+     padding: 24px;
+     background-color:#f5f5f7;
+     text-align: center;
+}
+.air{
+color: black;
+}
+
+/* make images inside slide-3 appear grey/desaturated */
+/* .slide-3 img{
+      background-color:rgb(128, 128, 128);;
+    max-width: 100%;
+    height: auto;
+    display: block; */
+
+#he{
+    display: inline;
+}
+#buy{
+    display: inline;
+}
+.slide-3{
+display: flex;
+background-color:#f5f5f7;
+color:black;
+/* background-image : url(https://t4.ftcdn.net/jpg/03/01/97/89/360_F_301978961_hgdYKF55dQkG7nUmXT5DHm0r5PgNWKz3.jpg); */
+/* background-size: cover;
+background-position: center; */
+
+
+}
+/* #more{
+   background-color: blue;
+    border: blue;
+ color: white;
+    padding: 3px;
+}
+#more:hover{
+border: blue;
+}
+
+#bu{
+    background-color:#0037ff;
+    border: blue;
+    color: balck;
+}
+#bu:hover{
+    background-color: darkblue;
+    border: darkblue;
+}
+#ht{
+    width: 1500px;
+    height: 1000px;
+    
+} */
+
+
+#slide-3{
+background-color:rgba(113, 184, 255, 0.842);
+justify-content: center;
+align-items:center;
+
+}
+.kuchbhi{}
+   
+#hello{
+    border:15px solid white;
+}
+
